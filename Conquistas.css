@@ -1,0 +1,113 @@
+.conquistas-pagina {
+    padding: 20px;
+    background-color: #f5f6fa;
+    min-height: 100vh;
+}
+
+.conquistas-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.conquistas-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.conquistas-topo h1 {
+    margin: 0;
+}
+
+.conquistas-topo p {
+    margin: 5px 0 0;
+    color: #666;
+}
+
+.conquistas-topo-botoes {
+    display: flex;
+    gap: 10px;
+}
+
+.conquistas-botao-novo {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.conquistas-botao-voltar {
+    background-color: #555;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.conquistas-botao-editar {
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.conquistas-botao-excluir {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.conquistas-lista-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.conquistas-lista-topo {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.conquistas-lista-topo h2 {
+    margin: 0;
+}
+
+.conquistas-lista-topo p {
+    margin: 5px 0 0;
+    color: #666;
+}
+
+.conquistas-tabela-container {
+    overflow-x: auto;
+}
+
+.conquistas-tabela {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.conquistas-tabela th,
+.conquistas-tabela td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.conquistas-tabela th {
+    background-color: #f0f0f0;
+}
+
+.conquistas-acoes {
+    display: flex;
+    gap: 8px;
+}

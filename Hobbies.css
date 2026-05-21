@@ -1,0 +1,170 @@
+.hobbies-pagina {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background-color: #f4f6f8;
+    min-height: 100vh;
+}
+
+.hobbies-container {
+    width: 100%;
+    max-width: 1200px;
+}
+
+.hobbies-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.hobbies-topo h1 {
+    margin: 0;
+}
+
+.hobbies-topo p {
+    margin: 5px 0 0 0;
+    color: #555;
+}
+
+.hobbies-topo-botoes {
+    display: flex;
+    gap: 10px;
+}
+
+.hobbies-botao-novo {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.hobbies-botao-voltar {
+    background-color: #777;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.hobbies-lista-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+.hobbies-lista-topo {
+    margin-bottom: 15px;
+}
+
+.hobbies-tabela-container {
+    overflow-x: auto;
+}
+
+.hobbies-tabela {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.hobbies-tabela th,
+.hobbies-tabela td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+.hobbies-tabela th {
+    background-color: #f0f0f0;
+}
+
+.hobbies-status {
+    padding: 5px 10px;
+    border-radius: 5px;
+    background-color: #e0e0e0;
+}
+
+.hobbies-acoes {
+    display: flex;
+    gap: 8px;
+}
+
+.hobbies-botao-editar {
+    background-color: #2196F3;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.hobbies-botao-excluir {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.hobbies-botao-editar:hover {
+    background-color: #1976D2;
+}
+
+.hobbies-botao-excluir:hover {
+    background-color: #d32f2f;
+}
+
+.hobbies-form-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.1);
+}
+
+.hobbies-form-centralizado {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.hobbies-formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.hobbies-formulario input,
+.hobbies-formulario select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.hobbies-botao-salvar {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hobbies-botao-cancelar {
+    background-color: #777;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hobbies-botao-salvar:hover {
+    background-color: #388E3C;
+}
+
+.hobbies-botao-cancelar:hover {
+    background-color: #555;
+}
